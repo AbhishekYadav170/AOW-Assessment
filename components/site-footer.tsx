@@ -81,7 +81,7 @@ export default function Footer() {
       {/* Copyright Bar */}
       <div className="border-t border-blue-700">
         <div className="max-w-7xl mx-auto px-6 py-4 text-sm text-center">
-          Copyright © 2025
+          Copyright © 2027
         </div>
       </div>
     </footer>
