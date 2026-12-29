@@ -164,6 +164,115 @@
 
 
 
+// "use client";
+
+// import Image from "next/image";
+// import Link from "next/link";
+// import AuthenticateSkillsSection from "@/components/authenticate-skills-section";
+// import WhyChooseSection from "@/components/why-choose-section";
+// import LoginSection from "@/components/login-section";
+// import TestimonialsSection from "@/components/testimonials-section";
+// import LetterCarousel from "@/components/letter-carousel";
+
+// export default function HomePage() {
+//   return (
+//     <div className="min-h-screen overflow-x-hidden bg-white">
+//       <div className="relative">
+//         {/* Hero Video Section */}
+//         <section
+//           className="relative h-[55vh] min-h-[350px] w-full overflow-hidden text-white md:h-[80vh] md:min-h-[550px]"
+//           style={{ zIndex: 1 }}
+//         >
+//           <video
+//             className="absolute inset-0 h-full w-full object-cover"
+//             autoPlay
+//             muted
+//             loop
+//             playsInline
+//           >
+//             <source
+//               src="/images/homepage/banner_video.mp4"
+//               type="video/mp4"
+//             />
+//           </video>
+
+//           <div className="relative z-10 mx-auto flex h-full max-w-7xl items-center px-5 py-6 sm:px-8 md:px-6">
+//             <div className="grid w-full grid-cols-1 items-center gap-4 lg:grid-cols-2 lg:gap-8">
+//               <div className="max-w-xl">
+//                 <h1 className="mb-4 text-2xl font-bold leading-tight sm:text-3xl md:mb-6 md:text-5xl">
+//                   Assessments in Secure Centers
+//                 </h1>
+
+//                 <Link
+//                   href="/services"
+//                   className="inline-flex items-center justify-center rounded-full bg-[#f73e5d] px-6 py-2.5 text-sm font-medium text-white transition-all hover:bg-[#df2949] sm:px-8 sm:py-3"
+//                 >
+//                   Get Started
+//                 </Link>
+//               </div>
+
+//               <div className="hidden items-center justify-center lg:flex">
+//                 <Image
+//                   src="/images/homepage/home_globe.gif"
+//                   alt="SkillKwiz assessment platform"
+//                   width={600}
+//                   height={400}
+//                   className="h-auto w-full max-w-md"
+//                 />
+//               </div>
+//             </div>
+//           </div>
+//         </section>
+
+//         {/* Call Center Image */}
+//         <div
+//           className="absolute left-0 top-[38vh] z-[2] h-auto w-full md:top-[50vh]"
+//         >
+//           <Image
+//             src="/images/homepage/call-center.png"
+//             alt="Call center agents with headsets"
+//             width={1920}
+//             height={980}
+//             priority
+//             sizes="100vw"
+//             className="h-auto w-full object-contain"
+//           />
+//         </div>
+
+//         {/* SkillKwiz Tag and Carousel */}
+//         <div
+//           className="relative z-[3] mt-[14vh] md:mt-[65vh]"
+//         >
+//           <div className="inline-block -ml-3 skew-x-12 bg-[#f6c648] px-4 py-2.5 text-[#00418d] sm:px-6 sm:py-4">
+//             <div className="-skew-x-12">
+//               <h2 className="text-xs font-bold sm:text-base md:text-xl">
+//                 SkillKwiz – Verified Skills, Simplified Hiring
+//               </h2>
+//             </div>
+//           </div>
+
+//           {/* Letter Carousel */}
+//           <div className="mb-8 mt-4 sm:mt-5 md:mb-12 md:mt-8">
+//             <LetterCarousel />
+//           </div>
+//         </div>
+//       </div>
+
+//       {/* Remaining Homepage Sections */}
+//       <div className="relative z-[3] bg-white">
+//         <AuthenticateSkillsSection />
+//         <WhyChooseSection />
+//         <TestimonialsSection />
+//         <LoginSection />
+//       </div>
+//     </div>
+//   );
+// }
+
+
+
+
+
 "use client";
 
 import Image from "next/image";
@@ -177,6 +286,8 @@ import LetterCarousel from "@/components/letter-carousel";
 export default function HomePage() {
   return (
     <div className="min-h-screen overflow-x-hidden bg-white">
+      {/* Keeps the banner below the fixed header */}
+      <div className="h-20 bg-[#050e2d] sm:h-[88px]" />
       <div className="relative">
         {/* Hero Video Section */}
         <section
@@ -241,7 +352,7 @@ export default function HomePage() {
 
         {/* SkillKwiz Tag and Carousel */}
         <div
-          className="relative z-[3] mt-[14vh] md:mt-[65vh]"
+          className="relative z-[3] mt-[14vh] md:mt-[max(2rem,calc(50vw-30vh))]"
         >
           <div className="inline-block -ml-3 skew-x-12 bg-[#f6c648] px-4 py-2.5 text-[#00418d] sm:px-6 sm:py-4">
             <div className="-skew-x-12">
@@ -268,3 +379,4 @@ export default function HomePage() {
     </div>
   );
 }
+
